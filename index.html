@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rakhi's Premium Universe 🌌 | 29 Sept 2026</title>
+    <!-- Premium Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Montserrat:wght@300;400;700&family=Space+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <!-- Enterprise Preloader -->
+    <div id="loader" class="preloader">
+        <div class="loader-ring"></div>
+        <p class="loader-text">INITIALIZING UNIVERSE...</p>
+    </div>
+
+    <!-- Audio Dock -->
+    <div class="audio-dock">
+        <button class="play-btn" id="master-play" aria-label="Play Music">▶</button>
+        <div class="visualizer" id="visualizer"></div>
+        <audio id="bg-track" src="music.mp3" loop preload="auto"></audio>
+    </div>
+
+    <!-- Parallax Hero Engine -->
+    <header class="hero-section" id="home">
+        <canvas id="particles-canvas" class="background-canvas"></canvas>
+        <div class="hero-content glass-panel">
+            <h4 class="sub-heading">WELCOME TO</h4>
+            <h1 class="main-heading">RAKHI'S DIMENSION</h1>
+            <div class="launch-date">29 . 09 . 2026</div>
+            <p class="hero-description">
+                A highly secure, customized digital experience engineered specifically for my favorite cousin. 
+                Scroll down to bypass the firewalls and explore your gift.
+            </p>
+        </div>
+    </header>
+
+    <main>
+        <!-- The Enigma Protocol (Cousin Security Module) -->
+        <section class="enigma-section">
+            <h2 class="section-title">Security Protocol Override</h2>
+            <p class="section-subtitle">Only the best cousin can bypass this firewall. Decode the terminal.</p>
+            
+            <div class="terminal-interface">
+                <div class="terminal-header">root@vivekprajapati.in:~# ./auth_rakhi.sh</div>
+                <p class="terminal-log">> SYSTEM LOCKED. AWAITING COUSIN VERIFICATION...</p>
+                <p class="terminal-hint">HINT: What is our bond? (Type 'COUSIN')</p>
+                
+                <!-- Morse Code for "COUSIN" -->
+                <div class="morse-code">-.-. --- ..- ... .. -.</div>
+                
+                <input type="text" class="terminal-input" id="morse-input" placeholder="Type decryption key here..." autocomplete="off">
+                <p id="terminal-response" class="terminal-feedback"></p>
+            </div>
+        </section>
+
+        <!-- The Memory Vault (3 Images Implementation) -->
+        <section class="memory-section" style="text-align: center; padding: 80px 20px;">
+            <h2 class="section-title">The Memory Vault</h2>
+            <p class="section-subtitle">A glimpse of our crazy moments together.</p>
+            
+            <div class="gallery-track" style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-top: 40px;">
+                
+                <!-- IMAGE 1 -->
+                <div class="polaroid-card">
+                    <!-- Just keep your photo named 'image1.jpg' in the folder -->
+                    <img src="image1.jpg" alt="Cousin Memory 1" style="width: 250px; height: 250px; object-fit: cover; border-radius: 8px; border: 4px solid white;">
+                    <p style="margin-top: 15px; font-family: 'Cinzel', serif; color: #ff1493; font-weight: bold;">Childhood Days ✨</p>
+                </div>
+
+                <!-- IMAGE 2 -->
+                <div class="polaroid-card" style="transform: translateY(-20px);">
+                    <!-- Just keep your photo named 'image2.jpg' in the folder -->
+                    <img src="image2.jpg" alt="Cousin Memory 2" style="width: 250px; height: 250px; object-fit: cover; border-radius: 8px; border: 4px solid white;">
+                    <p style="margin-top: 15px; font-family: 'Cinzel', serif; color: #00ffff; font-weight: bold;">Crime Partners 🕵️‍♀️</p>
+                </div>
+
+                <!-- IMAGE 3 -->
+                <div class="polaroid-card">
+                    <!-- Just keep your photo named 'image3.jpg' in the folder -->
+                    <img src="image3.jpg" alt="Cousin Memory 3" style="width: 250px; height: 250px; object-fit: cover; border-radius: 8px; border: 4px solid white;">
+                    <p style="margin-top: 15px; font-family: 'Cinzel', serif; color: #ff1493; font-weight: bold;">Family Vibes 👑</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Canvas Hardware-Accelerated Scratch Interface -->
+        <section class="reveal-section">
+            <h2 class="section-title">The Final Payload</h2>
+            <div class="scratch-wrapper">
+                <div class="scratch-underlay">
+                    <h2>Happy Raksha Bandhan<br>&<br>Happy Birthday!</h2>
+                    <div class="secret-message">
+                        Cousins by blood, friends by choice. Stay the same drama queen! <br>
+                        - Yours, Lost Vivek ‼️
+                    </div>
+                </div>
+                <canvas id="scratch-canvas" class="scratch-surface"></canvas>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Engineered with complex logic & love ❤️</p>
+        <p class="tech-stack">System Architecture deployed for 2026 Production Runtime</p>
+    </footer>
+
+    <!-- External Modular JavaScript -->
+    <script src="app.js" defer></script>
+</body>
+</html>
